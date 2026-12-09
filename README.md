@@ -43,6 +43,9 @@ Depois de editar, rode `compilar.bat` de novo.
 
 ## Como funciona
 
+A explicação completa, com o histórico de como o app foi construído e testado, está em **[COMO_FUNCIONA.md](COMO_FUNCIONA.md)**. Resumo:
+
+
 - **DDC/CI** pela `dxva2.dll` (`SetMonitorBrightness`, com `SetVCPFeature` no código VCP `0x10` como alternativa).
 - **Camada escura**: janela sem borda, preta, sempre no topo, semitransparente e "clicável através" (`WS_EX_LAYERED | WS_EX_TRANSPARENT`).
 - O estado fica em `%APPDATA%\BrilhoControlador\estado.txt`, e a inicialização automática fica na chave `HKCU\...\Run`.
